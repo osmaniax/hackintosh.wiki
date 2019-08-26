@@ -1,5 +1,5 @@
 Welcome to the hackintosh wiki!
  
-# <Hackintosh Install Guide>
+# Hackintosh Install Guide
 
 ## Tools
