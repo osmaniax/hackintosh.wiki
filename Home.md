@@ -1,3 +1,0 @@
-# Hackintosh Install Guide
-
-## Tools
