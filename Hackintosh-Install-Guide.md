@@ -1,10 +1,10 @@
 ## Lenovo ThinkPad E130(Core i5/Core i3)
 ### Files
---config.plist
+-- config.plist
 
 # Lenovo ThinkPad X230(Core i7/Core i5)
-## Files
-### config.plist
+### Files
+-- config.plist
 
 # Lenovo ThinkPad X240(Core i7)
 ## Files
