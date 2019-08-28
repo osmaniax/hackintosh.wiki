@@ -1,7 +1,7 @@
 ## How to Install 
 
 ### 1. Boot USBメモリの作成
-### 1. BIOSの起動順序をUSBメモリから起動するよう変更
+### 2. BIOSの起動順序をUSBメモリから起動するよう変更
 
 
 ## Lenovo ThinkPad E130(Core i5/Core i3)
