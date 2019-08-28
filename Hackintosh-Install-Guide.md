@@ -2,16 +2,16 @@
 ### Files
 -- config.plist
 
-# Lenovo ThinkPad X230(Core i7/Core i5)
+## Lenovo ThinkPad X230(Core i7/Core i5)
 ### Files
 -- config.plist
 
-# Lenovo ThinkPad X240(Core i7)
-## Files
-### config.plist
+## Lenovo ThinkPad X240(Core i7)
+### Files
+-- config.plist
 
-# Lenovo ThinkPad X250(Core i5)
-## Files
-### config.plist
+## Lenovo ThinkPad X250(Core i5)
+### Files
+-- config.plist
 
-# Tools
+## Tools
